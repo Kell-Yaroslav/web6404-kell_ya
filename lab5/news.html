@@ -26,30 +26,17 @@
         <h1 class="page-title">Мировые новости</h1>
         <p class="page-subtitle">Важные события для трейдеров</p>
 
-        <!-- ЯВНЫЙ FLEXBOX для списка новостей -->
-        <div class="news-list">
-            <article class="news-card">
-                <p class="news-card__date">15 мая 2026</p>
-                <h2 class="news-card__title">ФРС повысила ключевую ставку</h2>
-                <p class="news-card__text">Федеральная резервная система США объявила о повышении ставки на 0.25%.</p>
-            </article>
-
-            <article class="news-card">
-                <p class="news-card__date">12 мая 2026</p>
-                <h2 class="news-card__title">Bitcoin преодолел отметку $70,000</h2>
-                <p class="news-card__text">Криптовалюта обновила исторический максимум на фоне роста интереса институциональных инвесторов.</p>
-            </article>
-
-            <article class="news-card">
-                <p class="news-card__date">10 мая 2026</p>
-                <h2 class="news-card__title">ЕЦБ сохранил мягкую монетарную политику</h2>
-                <p class="news-card__text">Европейский центральный банк оставил ставку без изменений, поддержав рынок акций ЕС.</p>
-            </article>
+        <!-- Контейнер для асинхронной загрузки новостей -->
+        <div class="news-list" id="newsList">
+            
         </div>
     </main>
 
     <footer class="footer">
         <p class="footer__text">&copy; 2026 TradeDiary · Келль Я.А. · группа 6404</p>
     </footer>
+
+    <!-- скрипт для загрузки данных -->
+    <script src="js/script.js"></script>
 </body>
 </html>
